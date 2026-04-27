@@ -1,0 +1,6 @@
+Student: 2025-0803 (Jocel Jhon A. Golisao)
+Original: Act5_example.txt
+Timestamp: 20260420_071414
+Size: 104 bytes
+Path: C:\Users\Ramstore\Documents\Golisao_Activity_5\backup_2025-0803\Act5_example_2025-0803_20260420_071414.txt
+------------------------------
